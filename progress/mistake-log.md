@@ -47,3 +47,30 @@ Removed the unnecessary condition checking whether the k-th score was positive.
 
 **Key Learning:**
 Participants before position k can still qualify if their scores are positive.
+
+---
+
+## Day 2 – 29 December 2026
+
+### 50A - Domino Piling
+- No significant mistake recorded.
+- Successfully solved the problem using mathematical reasoning.
+
+### 282A - Bit++
+- No significant mistake recorded.
+- Successfully handled increment and decrement operations.
+
+### 339A - Helpful Maths
+- No significant mistake recorded.
+- Successfully extracted and sorted the numbers.
+
+### 266A - Stones on the Table
+- No significant mistake recorded.
+- Successfully handled adjacent character comparisons.
+
+### 112A - Petya and Strings
+- Referred to the ASCII table to understand uppercase and lowercase character values.
+- Learned how character conversion helps in case-insensitive comparison.
+
+### Key Learning
+Always understand the underlying concept instead of memorising an implementation. External references can be useful learning tools.

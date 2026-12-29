@@ -16,3 +16,22 @@
 | 231A - Team | A | Pending | - |
 | 263A - Beautiful Matrix | A | Pending | - |
 | 158A - Next Round | B | Pending | - |
+
+---
+
+## Day 2 – 29 December 2026
+
+| Problem | Initial Classification | Revision Status | New Classification |
+|---|:---:|---|:---:|
+| 50A - Domino Piling | A | Pending | - |
+| 282A - Bit++ | A | Pending | - |
+| 339A - Helpful Maths | A | Pending | - |
+| 266A - Stones on the Table | A | Pending | - |
+| 112A - Petya and Strings | B | Pending | - |
+
+### Revision Goals
+
+- Re-solve each problem without looking at the original code.
+- Explain the approach independently.
+- Test important edge cases.
+- Improve the classification if the solution can be reproduced independently.0
