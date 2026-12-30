@@ -34,4 +34,29 @@
 - Re-solve each problem without looking at the original code.
 - Explain the approach independently.
 - Test important edge cases.
-- Improve the classification if the solution can be reproduced independently.0
+- Improve the classification if the solution can be reproduced independently.
+
+
+---
+
+## Day 3 – 30 December 2026
+
+| Problem | Initial Classification | Revision Status | New Classification |
+|---|:---:|---|:---:|
+| 617A - Elephant | A | Pending | - |
+| 791A - Bear and Big Brother | A | Pending | - |
+| 136A - Presents | B | Pending | - |
+| 266B - Queue at the School | A | Pending | - |
+| 41A - Translation | A | Pending | - |
+
+### Revision Goals
+
+- Re-solve every problem without looking at the original code.
+- Explain the approach independently.
+- Test important edge cases.
+- Practise interpreting problem statements without external help.
+- Improve classification if the solution can be reproduced independently.
+
+### Special Revision Focus
+
+**136A - Presents:** Practise understanding the English problem statement and identifying the giver-to-receiver relationship without assistance.

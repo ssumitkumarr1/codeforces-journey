@@ -11,9 +11,9 @@
 
 ## Overall Statistics
 
-- Total Problems Solved: 10
-- Independent (A): 7
-- Minor Hints (B): 3
+- Total Problems Solved: 15
+- Independent (A): 11
+- Minor Hints (B): 4
 - Substantial Guidance (C): 0
 - Editorial Dependent (D): 0
 
@@ -31,3 +31,8 @@
 | 339A - Helpful Maths | 800 | A | Pending |
 | 266A - Stones on the Table | 800 | A | Pending |
 | 112A - Petya and Strings | 800 | B | Pending |
+| 617A - Elephant | 800 | A | Pending |
+| 791A - Bear and Big Brother | 800 | A | Pending |
+| 136A - Presents | 800 | B | Pending |
+| 266B - Queue at the School | 800 | A | Pending |
+| 41A - Translation | 800 | A | Pending |

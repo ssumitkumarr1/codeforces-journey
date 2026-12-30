@@ -74,3 +74,34 @@ Participants before position k can still qualify if their scores are positive.
 
 ### Key Learning
 Always understand the underlying concept instead of memorising an implementation. External references can be useful learning tools.
+
+
+---
+
+## Day 3 – 30 December 2026
+
+### 617A - Elephant
+- No significant implementation mistakes recorded.
+- Successfully applied greedy reasoning to minimise the number of moves.
+
+### 791A - Bear and Big Brother
+- No significant implementation mistakes recorded.
+- Correctly used the strict comparison condition `l <= b` to continue until Limak became heavier.
+
+### 136A - Presents
+- Initially struggled to understand the English problem statement.
+- Needed assistance interpreting the giver-to-receiver relationship.
+- Independently implemented reverse mapping using an auxiliary array.
+
+### 266B - Queue at the School
+- No significant implementation mistakes recorded.
+- Correctly used `i++` after swapping to prevent a boy from moving twice in one second.
+
+### 41A - Translation
+- No significant implementation mistakes recorded.
+- Independently implemented reverse string comparison using two indices.
+
+### Key Learning
+Understanding the problem statement is an essential part of solving a programming problem. Continue improving English comprehension alongside coding ability.
+
+
